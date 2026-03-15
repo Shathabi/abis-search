@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Target Companies - VP Growth Tracking</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .company-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .company-card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .company-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .company-name {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .status-badge {
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .status-none {
+            background: #fee;
+            color: #c33;
+        }
+
+        .info-section {
+            margin: 1rem 0;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #666;
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .info-value {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .link-btn {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 0.7rem 1.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .link-btn:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+        }
+
+        .benchmark-section {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .benchmark-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 1.5rem;
+        }
+
+        .benchmark-card {
+            background: #f9fafb;
+            padding: 1.5rem;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .benchmark-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 1rem;
+        }
+
+        .benchmark-item {
+            margin: 0.5rem 0;
+            color: #555;
+        }
+
+        .recommendations {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .recommendations h2 {
+            color: #333;
+            margin-bottom: 1.5rem;
+        }
+
+        .rec-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .rec-list li {
+            padding: 1rem;
+            margin: 0.5rem 0;
+            background: #f9fafb;
+            border-radius: 8px;
+            border-left: 4px solid #10b981;
+        }
+
+        .last-updated {
+            text-align: center;
+            color: white;
+            opacity: 0.8;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎯 Target Companies Tracker</h1>
+            <p class="subtitle">VP of Growth & VP of Demand Generation Opportunities</p>
+        </header>
+
+        <!-- Companies Grid -->
+        <div class="company-grid">
+            <!-- Google -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div class="company-name">Google</div>
+                    <span class="status-badge status-none">No roles</span>
+                </div>
+                <div class="info-section">
+                    <div class="info-label">Closest Role:</div>
+                    <div class="info-value">Head of Growth and Strategic Initiatives, YouTube (India/Vietnam)</div>
+                </div>
+                <div class="info-section">
+                    <div class="info-label">Typical VP Compensation:</div>
+                    <div class="info-value">$285K-$516K base + equity<br>Total: $754K-$2.45M+</div>
+                </div>
+                <a href="https://careers.google.com" target="_blank" class="link-btn">Visit Careers Page →</a>
+            </div>
+
+            <!-- Meta -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div class="company-name">Meta</div>
+                    <span class="status-badge status-none">No roles</span>
+                </div>
+                <div class="info-section">
+                    <div class="info-label">Current Leadership:</div>
+                    <div class="info-value">Alex Schultz - Global Marketing & Growth</div>
+                </div>
+                <div class="info-section">
+                    <div class="info-label">Typical VP Compensation:</div>
+                    <div class="info-value">$203K-$498K base + equity<br>Total: up to $4.4M+</div>
+                </div>
+                <a href="https://www.metacareers.com" target="_blank" class="link-btn">Visit Careers Page →</a>
+            </div>
+
+            <!-- ServiceNow -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div class="company-name">ServiceNow</div>
+                    <span class="status-badge status-none">No roles</span>
+                </div>
+                <div class="info-section">
+                    <div class="info-label">Available Marketing Roles:</div>
+                    <div class="info-value">Senior PMM (Santa Clara, San Diego)<br>Sr. Industry Solutions Marketing Manager</div>
+                </div>
+                <div class="info-section">
+                    <div class="info-label">Typical Compensation:</div>
+                    <div class="info-value">Median $185K, senior roles up to $828K</div>
+                </div>
+                <a href="https://careers.servicenow.com" target="_blank" class="link-btn">Visit Careers Page →</a>
+            </div>
+
+            <!-- DoorDash -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div class="company-name">DoorDash</div>
+                    <span class="status-badge status-none">No roles</span>
+                </div>
+                <div class="info-section">
+                    <div class="info-label">Current Leadership:</div>
+                    <div class="info-value">Andy Wells - Head of Growth Marketing (80+ team)</div>
+                </div>
+                <div class="info-section">
+                    <div class="info-label">Available Roles:</div>
+                    <div class="info-value">Director, Partner Marketing (Boston)<br>Sr. Associate Growth Marketing (LA)</div>
+                </div>
+                <a href="https://careersatdoordash.com" target="_blank" class="link-btn">Visit Careers Page →</a>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="company-card">
+                <div class="company-header">
+                    <div class="company-name">LinkedIn</div>
+                    <span class="status-badge status-none">No roles</span>
+                </div>
+                <div class="info-section">
+                    <div class="info-label">Note:</div>
+                    <div class="info-value">LinkedIn platform shows 3,000+ VP of Growth roles at other companies, but none at LinkedIn itself</div>
+                </div>
+                <a href="https://careers.linkedin.com" target="_blank" class="link-btn">Visit Careers Page →</a>
+            </div>
+        </div>
+
+        <!-- Industry Benchmarks -->
+        <div class="benchmark-section">
+            <h2>💰 Industry Compensation Benchmarks</h2>
+            <div class="benchmark-grid">
+                <div class="benchmark-card">
+                    <div class="benchmark-title">VP of Growth</div>
+                    <div class="benchmark-item"><strong>Average:</strong> $157,532</div>
+                    <div class="benchmark-item"><strong>Range:</strong> $115K - $277K base</div>
+                    <div class="benchmark-item"><strong>SF Bay Area:</strong> $257,227 avg</div>
+                    <div class="benchmark-item"><strong>Equity:</strong> 0.25% - 1.0%</div>
+                    <div class="benchmark-item"><strong>Total Comp (Large Tech):</strong> $500K - $2.5M+</div>
+                </div>
+
+                <div class="benchmark-card">
+                    <div class="benchmark-title">VP of Demand Generation</div>
+                    <div class="benchmark-item"><strong>Average:</strong> $130K - $157K</div>
+                    <div class="benchmark-item"><strong>Range:</strong> $100K - $184K+</div>
+                    <div class="benchmark-item"><strong>SF Bay Area:</strong> $257,227 avg</div>
+                    <div class="benchmark-item"><strong>Note:</strong> Significant RSU/stock grants at large tech</div>
+                </div>
+
+                <div class="benchmark-card">
+                    <div class="benchmark-title">Key Insights</div>
+                    <div class="benchmark-item">• 60-75% of VP comp from equity/RSUs at large tech</div>
+                    <div class="benchmark-item">• Often filled through executive recruiters</div>
+                    <div class="benchmark-item">• Internal promotions common</div>
+                    <div class="benchmark-item">• Public postings rare and brief</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recommendations -->
+        <div class="recommendations">
+            <h2>📋 Action Plan</h2>
+            <ul class="rec-list">
+                <li>✓ Set up job alerts on each company's career page for VP-level marketing/growth roles</li>
+                <li>✓ Network directly with current employees via LinkedIn - VP roles often filled through referrals</li>
+                <li>✓ Engage executive recruiters specializing in tech marketing (Spencer Stuart, Heidrick & Struggles, Korn Ferry)</li>
+                <li>✓ Monitor company career pages weekly for new postings</li>
+                <li>✓ Consider adjacent roles: Head of Growth, VP of Marketing, VP of Product Marketing</li>
+            </ul>
+        </div>
+
+        <div class="last-updated">
+            Last updated: February 16, 2026 | Check back weekly for new opportunities
+        </div>
+    </div>
+</body>
+</html>
